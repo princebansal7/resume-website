@@ -534,7 +534,7 @@
 
 /* ---------- Reveal animation utility ---------- */
 /* Animation (not transition) so elements that define their own hover
-   transitions (.cert, .project, .minor …) still fade in smoothly, and the
+   transitions (.cert, .project, .tile …) still fade in smoothly, and the
    compositor hint only exists while the animation runs. */
 .reveal {
     opacity: 0;
@@ -561,11 +561,9 @@
 
 /* Staggered entrance for card grids */
 .projects__grid > .reveal:nth-child(2),
-.certs__grid > .reveal:nth-child(2),
-.minor__grid > .reveal:nth-child(2) { --reveal-delay: 80ms; }
+.certs__grid > .reveal:nth-child(2) { --reveal-delay: 80ms; }
 .projects__grid > .reveal:nth-child(3),
-.certs__grid > .reveal:nth-child(3),
-.minor__grid > .reveal:nth-child(3) { --reveal-delay: 160ms; }
+.certs__grid > .reveal:nth-child(3) { --reveal-delay: 160ms; }
 .projects__grid > .reveal:nth-child(4) { --reveal-delay: 240ms; }
 .projects__grid > .reveal:nth-child(5) { --reveal-delay: 320ms; }
 

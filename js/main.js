@@ -446,6 +446,21 @@
         }
     })();
 
+    /* -------- Cursor spotlight on Education & beyond tiles -------- */
+    if (!prefersReducedMotion) {
+        document.querySelectorAll(".tile").forEach((tile) => {
+            tile.addEventListener(
+                "pointermove",
+                (e) => {
+                    const r = tile.getBoundingClientRect();
+                    tile.style.setProperty("--mx", `${e.clientX - r.left}px`);
+                    tile.style.setProperty("--my", `${e.clientY - r.top}px`);
+                },
+                { passive: true }
+            );
+        });
+    }
+
     /* -------- Update copyright year -------- */
     const yearEl = document.getElementById("year");
     if (yearEl) yearEl.textContent = new Date().getFullYear();
